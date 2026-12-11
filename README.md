@@ -24,4 +24,5 @@ Estudiante de Ingeniería de Sistemas (Huancayo, Perú). Construyo un perfil que
 - [ ] Networking Basics (Cisco)
 
 ## Contacto
-[LinkedIn] · [correo]
+[[LinkedIn](https://www.linkedin.com/in/oliver-aaron-cabrera-solis-1982b436a/)] · [[Contacto](60933023@continental.edu.pe
+)]
